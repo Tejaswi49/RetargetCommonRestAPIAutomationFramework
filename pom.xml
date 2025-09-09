@@ -4,8 +4,8 @@
   <groupId>TestingFramework</groupId>
   <artifactId>RetargetCommonRestAPIAutomationFramework</artifactId>
   <version>1.0-SNAPSHOT</version>
-  <name>Archetype - RetargetCommonRestAPIAutomationFramework</name>
-  <url>http://maven.apache.org</url>
+<!--  <name>Archetype - RetargetCommonRestAPIAutomationFramework</name>-->
+<!--  <url>http://maven.apache.org</url>-->
   <properties>
     <maven.compiler.source>11</maven.compiler.source>
     <maven.compiler.target>11</maven.compiler.target>
@@ -68,5 +68,6 @@
       <artifactId>commons-lang3</artifactId>
       <version>${apacheCommonLangVersion}</version>
     </dependency>
+
   </dependencies>
 </project>
